@@ -1,0 +1,130 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ondéa — Canapés et poufs</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--ink:#271e18;--paper:#fffcf7}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Helvetica Neue",Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit;border:0;background:none;padding:0}button:hover,a:hover{opacity:.76}header,nav,.row,footer,.cta,.tabs{display:flex;align-items:center;gap:24px}header,.row,footer{justify-content:space-between}header{height:80px;padding:0 5%;position:relative;font-size:14px}.logo{font: bold 45px/1 Georgia;letter-spacing:-3px}header .logo{position:absolute;left:50%;transform:translateX(-50%)}header button{display:flex;align-items:center;gap:9px}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}.hero{height:40vw;display:flex;align-items:center;padding:0 5%;background:center/cover;position:relative}.over{text-transform:uppercase;letter-spacing:.18em;font-size:clamp(10px,.85vw,14px);font-weight:550;display:flex;align-items:center;gap:10px}.over:before{content:'';width:9px;height:9px;border-radius:50%;background:#e9490a}h1,h2,h3{font:normal 4vw/1 Georgia,"Times New Roman",serif;letter-spacing:-.05em;margin:0}h1{font-size:5.7vw;margin:1.5vw 0 2.4vw;line-height:.98}em{font-weight:normal}.cta{justify-content:center;background:var(--ink);color:white;border-radius:50px;padding:15px 25px;width:fit-content;font-size:14px}.cta svg{width:20px}.play{display:flex;align-items:center;gap:10px;font-size:14px;position:absolute;right:4%;bottom:7%;background:#fffaf2eb;border-radius:40px;padding:12px 19px}.play svg{width:16px;fill:currentColor}
+section,article{padding:4.5vw 5%}.tabs{gap:8px}.tabs button{padding:8px 19px;border-radius:30px;border:1px solid #d5ccc1;font-size:14px}.tabs [aria-pressed=true]{background:var(--ink);color:white}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px 1.6vw;margin-top:30px}.card{text-align:left}.pic{display:block;position:relative;aspect-ratio:4/3;background-size:301% 201%;border-radius:16px}.plus,.close{border-radius:50%;background:var(--paper);width:38px;height:38px;display:grid;place-items:center;font-size:23px;font-weight:300}.plus{position:absolute;bottom:15px;right:15px}.card .row{margin-top:15px;font-size:17px}.card:hover{opacity:1}.card:hover .plus{background:var(--ink);color:white}small,.note{font-size:13px;color:#695f56}.feature{display:flex;align-items:center;background:#f4ede3;margin-top:3vw}.feature .pic{width:50%;border-radius:0}.copy{padding:5%;width:50%}p{line-height:1.6;max-width:55ch;margin:1.3em 0}.films{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}video{width:100%;aspect-ratio:16/9;background:#221d18;border-radius:14px}#faq{display:grid;grid-template-columns:40% 1fr;border-top:1px solid #ded5c9}summary{cursor:pointer;list-style:none;padding:20px 0;font-size:17px}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}details{border-bottom:1px solid #ded5c9}footer{padding:45px 5%;background:var(--ink);color:var(--paper);flex-wrap:wrap}
+dialog{background:var(--paper);color:inherit;border:0;padding:40px;width:min(1040px,94%);border-radius:22px;max-height:92dvh}dialog::backdrop{background:#1b100d80}body:has(dialog[open]){overflow:hidden}.close{position:absolute;right:12px;top:10px;z-index:1}.detail{display:grid;grid-template-columns:1.1fr 1fr;gap:35px}h3{font-size:38px;margin:10px 0 16px}.sw{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:18px 3px}.dot{background-size:2305% auto;border-radius:100%;aspect-ratio:1;outline:1px solid #0001}.dot[aria-pressed=true]{outline:2px solid;outline-offset:3px}.wide{width:100%;margin-top:20px}.thumbs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.thumbs img{width:62px;height:50px;object-fit:cover;border-radius:7px}.main{width:100%;aspect-ratio:4/3;object-fit:contain;background:#f2eee9;border-radius:12px;display:block}.basket{width:min(500px,96%)}.line{display:grid;grid-template-columns:95px 1fr auto;gap:14px;border-bottom:1px solid #ddd1c5;padding:20px 0;margin-bottom:16px}.qty button{padding:4px 10px;border:1px solid #dec;border-radius:30px;margin:7px 0}.qty span{margin:12px}.menu{display:none}.textlink{text-decoration:underline;text-underline-offset:4px}button:disabled{opacity:.6;cursor:default}
+@media(max-width:850px){nav{gap:14px}header{font-size:12px}.cta{padding:12px 17px;font-size:13px}.detail{gap:20px}.card .row{font-size:14px;gap:3px}}
+@media(max-width:740px){header{height:65px}.logo{font-size:35px}nav:first-child,nav a,.baglabel{display:none}.menu{display:flex}nav{gap:6px}.hero{height:calc(265px + 65vw);background-size:auto 66vw;background-position:92% bottom;background-repeat:no-repeat;background-color:#e4c2a0;align-items:flex-start;padding-top:32px}.hero:before{position:absolute;inset:0;content:'';background:linear-gradient(#efd5b8 0,#e4c2a0 255px,transparent 325px)}.hero>div{position:relative}h1{font-size:53px;margin:14px 0 20px}.play{bottom:10px;font-size:12px;padding:6px 12px}.over{font-size:10px}section{padding:38px 5%}h2{font-size:39px}section>.row{align-items:flex-start;flex-direction:column;gap:20px}.grid,.detail,.films,#faq{grid-template-columns:1fr}.grid{gap:25px;margin-top:20px}.card .row{font-size:17px}.feature{flex-direction:column}.copy,.feature .pic{width:100%}.copy{padding:32px 5%}.tabs button{padding:7px 15px}dialog{padding:35px 18px 24px}.thumbs img{width:43px;height:36px}.sw{gap:9px}.line{grid-template-columns:65px 1fr auto;gap:8px;font-size:14px}h3{font-size:31px}footer{font-size:13px}.detail .main{max-height:32vh}}
+</style></head><body>
+<header><nav><a href="#collection" onclick="filterBy(1)">Canapés</a><a href="#collection" onclick="filterBy(2)">Poufs</a><button onclick="palette()">Nuancier</button></nav>
+<button class="menu" aria-label="Menu" onclick="menu()"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
+<a class="logo" href="#" onclick="filterBy(0)">Ondéa</a>
+<nav><a href="#faq">FAQ</a><button onclick="basket()" aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7ZM8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="baglabel">Panier</span><span id="count">(0)</span></button></nav></header>
+
+<main>
+<div class="hero"><div><div class="over">Collection Bulle</div><h1>Le confort<br><em>en courbes.</em></h1><a href="#collection" class="cta" onclick="filterBy(0)">Découvrir la collection <svg viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></div>
+<button class="play" onclick="film()"><svg viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg>Voir la vidéo</button></div>
+<section id="collection"><div class="row"><h2>La collection</h2><div class="tabs"><button onclick="filterBy(0)">Tout</button><button onclick="filterBy(1)">Canapés</button><button onclick="filterBy(2)">Poufs</button></div></div><div class="grid"></div><p class="note">Visuels de présentation générés par IA. Découvrez les photos réelles dans chaque fiche.</p></section>
+<div class="feature"><div class="pic" id="macro"></div><div class="copy"><h2>32 nuances<br><em>de Bulle.</em></h2><p>Un grenat profond, un ivoire discret ou une maille bicolore ? Comparez les échantillons de tissu et retrouvez votre référence sur chaque modèle.</p><button class="cta" onclick="palette()">Explorer le nuancier ↗</button></div></div>
+<section id="videos"><h2>Dans les coulisses</h2><div class="films"><div><video controls playsinline muted preload="metadata"></video>De la compression au déballage</div><div><video controls playsinline muted preload="metadata"></video>La mise sous vide et l’emballage en atelier</div></div></section>
+<section id="faq"><h2>Vos questions</h2><div><details><summary>Quelle taille choisir ?</summary><p>Comptez 112 cm de large pour une place, 190 cm pour deux et 240 cm pour trois. Tracez la surface au sol avec du ruban de masquage pour vérifier le passage autour du canapé.</p></details><details><summary>Comment choisir mon coloris ?</summary><p>Chaque pastille reprend un échantillon du tissu. La lumière et votre écran peuvent modifier sa teinte. Vérifiez le code RB de votre sélection avant de commander.</p></details><details><summary>La livraison est-elle incluse ?</summary><p>Les prix affichés incluent la livraison en France métropolitaine. Vérifiez que votre adresse est desservie au moment du paiement.</p></details><details><summary>Le pouf est-il vendu avec le canapé ?</summary><p>Les cinq pièces se commandent séparément. Pour composer un ensemble, ajoutez chaque pièce au panier avec le coloris de votre choix.</p></details></div></section></main>
+<footer><a href="#" class="logo">Ondéa</a><a href="#videos">Vidéos</a><a href="#faq">FAQ</a><span>France · EUR</span></footer>
+<dialog aria-label="Détails"><button aria-label="Fermer" class="close" onclick="dlg.close()">×</button><div id="body"></div></dialog>
+<script src="assets/nuances.js"></script><script>
+const P=[["Canapé 1 place", "solo", 899, "112 × 105 × 72 cm", "Un dossier qui se prolonge en accoudoirs pour créer un coin lecture à soi.", 30, "5194 9749 31c1"], ["Canapé 2 places", "duo", 1190, "190 × 108 × 76 cm", "Une assise à partager, avec un dossier bas qui laisse la vue dégagée.", 7, "8f77 cc70 1820 0622"], ["Canapé 3 places", "trio", 1350, "240 × 108 × 76 cm", "Deux mètres quarante de courbes pour se retrouver à trois ou s’allonger de tout son long.", 1, "6f79 020f 8794 579c 6324 1f86"], ["Petit pouf", "petit-pouf", 329, "80 × 80 × 36 cm", "Un repose-pieds arrondi à glisser devant le canapé. Osez le contraste ou jouez le ton sur ton.", 26, "020f 5194 a5a6 8a2d"], ["Pouf long", "pouf-long", 849, "Longueur 180 cm · profondeur et hauteur à confirmer", "Un grand repose-pieds qui suit la ligne du canapé, pour étendre les jambes à deux.", 3, "716f"]],C=[["RB-01 · Ivoire", 1050, 290], ["RB-02 · Lin", 150, 640], ["RB-03 · Perle", 145, 290], ["RB-04 · Gris fumé", 150, 470], ["RB-05 · Anthracite", 145, 820], ["RB-06 · Noir", 140, 1000], ["RB-07 · Grenat", 1460, 630], ["RB-08 · Mandarine", 1190, 635], ["RB-09 · Orange et graphite", 1320, 630], ["RB-10 · Rose et graphite", 1470, 810], ["RB-11 · Rose et prune", 1470, 990], ["RB-12 · Aubergine", 1600, 810], ["RB-13 · Anis et violet", 1340, 990], ["RB-14 · Or et graphite", 1190, 805], ["RB-15 · Citron et noir", 1060, 810], ["RB-16 · Citron et marine", 570, 640], ["RB-17 · Citron", 1050, 465], ["RB-18 · Pistache", 700, 640], ["RB-19 · Anis et graphite", 1060, 990], ["RB-20 · Anis et noir", 700, 990], ["RB-21 · Olive et marine", 565, 810], ["RB-22 · Sapin", 560, 990], ["RB-23 · Marine", 1610, 990], ["RB-24 · Cobalt", 280, 990], ["RB-25 · Denim", 285, 640], ["RB-26 · Framboise", 1600, 630], ["RB-27 · Brume", 480, 380], ["RB-28 · Sauge", 430, 640], ["RB-29 · Pin", 420, 820], ["RB-30 · Paon", 420, 995], ["RB-31 · Brique", 1380, 380], ["RB-32 · Ocre", 1050, 640]],A={"film1.mp4": "assets/film1.mp4", "6f79.jpg": "assets/6f79.jpg", "film2.mp4": "assets/film2.mp4", "31c1.jpg": "assets/31c1.jpg", "8a2d.jpg": "assets/8a2d.jpg", "467f.jpg": "assets/467f.jpg", "5194.jpg": "assets/5194.jpg", "579c.jpg": "assets/579c.jpg", "cc70.jpg": "assets/cc70.jpg", "studio.png": "assets/studio.png", "020f.jpg": "assets/020f.jpg", "6324.jpg": "assets/6324.jpg", "nuances.js": "assets/nuances.js", "0622.jpg": "assets/0622.jpg", "716f.jpg": "assets/716f.jpg", "salon.png": "assets/salon.png", "9749.jpg": "assets/9749.jpg", "1f86.jpg": "assets/1f86.jpg", "a5a6.jpg": "assets/a5a6.jpg", "8f77.jpg": "assets/8f77.jpg", "1820.jpg": "assets/1820.jpg", "8794.jpg": "assets/8794.jpg"},V=null,D=null,$=s=>document.querySelector(s),dlg=$('dialog'),body=$('#body'),money=n=>n.toLocaleString('fr-FR')+' €',url=f=>'url("'+A[f]+'")'
+$('.hero').style.backgroundImage=url('salon.png')
+document.querySelectorAll('video').forEach((v,i)=>v.src=A['film'+(i+1)+'.mp4'])
+const pic=i=>'<span class="pic" style="background-image:url('+A['studio.png']+');background-position:'+([0,50,100][i%3])+'% '+(i<3?0:100)+'%">'
+$('#macro').outerHTML=pic(5)+'</span>'
+function filterBy(k){document.querySelectorAll('.tabs button').forEach((b,j)=>b.setAttribute('aria-pressed',j===k));$('.grid').innerHTML=P.map(([t,h,r,d],i)=>k&&k!==(i<3?1:2)?'':'<button class="card" onclick="product('+i+')">'+pic(i)+'<span class="plus">+</span></span><span class="row">'+t+'<span>'+money(V?.[i][0]?.[2]/100||r)+'</span></span><small>'+d+'</small></button>').join('')}
+function show(html,narrow=false){dlg.classList.toggle('basket',narrow);body.innerHTML=html;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+dlg.onclick=e=>{if(e.target===dlg&& !dlg.matches(':hover'))dlg.close()}
+dlg.onclose=()=>{if(!dlg.open)body.innerHTML=''}
+function film(){show('<video muted autoplay controls playsinline src="'+A['film1.mp4']+'"></video><p>De la compression au déballage</p><a class="textlink" onclick="dlg.close()" href="#videos">Voir les deux vidéos</a>')}
+function menu(){show('<h3>Ondéa</h3>'+['Canapés','Poufs','Nuancier','Vidéos','FAQ'].map((n,i)=>'<p><a href="#'+(['collection','collection','collection','videos','faq'][i])+'" onclick="dlg.close();'+(i<2?'filterBy('+(i+1)+')':i===2?'event.preventDefault();setTimeout(palette,50)':'')+'">'+n+'</a></p>').join(''),true)}
+let selected=7,current=-1,cart=[]
+try{cart=JSON.parse(localStorage.ondea||'[]')}catch{}
+function save(){try{localStorage.ondea=JSON.stringify(cart)}catch{}$('#count').textContent='('+cart.reduce((s,l)=>s+l.q,0)+')'}
+function variant(i,c){return V?.[i].find(v=>v[0]===C[c][0].slice(0,5))}
+function swatches(){return '<div id="color"></div><div class="sw">'+C.map(([n,x,y],i)=>'<button class="dot" title="'+n+'" aria-label="'+n+'" style="background-image:url('+A['467f.jpg']+');background-position:'+(x-37)/1632*100+'% '+(y-37)/1205*100+'%" onclick="choose('+i+')"></button>').join('')+'</div>'}
+const tones='f6f1dc c2b498 bbbbbe 797d7a 353840 15161c 98132f ff6700 424244-ff530c 45434e-bf1857 331b45-bc1556 382452 36214c-c4cf28 494744-fede09 ffeb36-171820 ffea26-182364 ffe11b c8c341 424345-c4d826 c2ce28-13131c aebd37-182765 155338 18283d 0e44ae 52718b c01263 a0baad-536c78 919674 32655a 00758b 98352b d09112'.split(' ').map(s=>s.split('-').map(x=>x.match(/../g).map(y=>parseInt(y,16))))
+const bases=[]
+function paint(el,i,c,img){
+ const w=584,h=436
+ el.width=w;el.height=h
+ const ctx=el.getContext('2d')
+ if(!bases[i]){
+ ctx.drawImage(img,4+591*(i%3),4+443*Math.floor(i/3),w,h,0,0,w,h)
+ bases[i]=ctx.getImageData(0,0,w,h)
+ }
+ const out=ctx.createImageData(w,h),d=out.data
+ d.set(bases[i].data)
+ const [main,second]=tones[c],step=[4,3,2.5,5,3][i]
+ if(c!==7)for(let j=0;j<d.length;j+=4){
+ const r=d[j],g=d[j+1],b=d[j+2],diff=r-b
+ if(diff<9)continue
+ const mask=Math.min(1,(diff-9)/Math.min(49,r*.6)),light=(r+.8*g-1.6*b)/315
+ let mix=0
+ if(second){
+ const x=j/4%w,y=Math.floor(j/4/w),row=Math.floor(y/step)
+ const u=((x/step+row*.5)%1)-.5,v=y/step-row-.5
+ mix=Math.max(0,Math.min(1,(.158-u*u-v*v)*7))
+ }
+ for(let k=0;k<3;k++){
+ const t=second?main[k]*(1-mix)+second[k]*mix:main[k]
+ const val=t*Math.pow(Math.max(0,light),.72)+Math.max(0,light-.79)*43+b*.82
+ d[j+k]=d[j+k]*(1-mask)+val*mask
+ }
+ }
+ ctx.putImageData(out,0,0)
+}
+let model=1
+const source=new Image()
+source.src=window.ondeaBase
+function preview(el,i,c){
+ el.setAttribute('aria-label',P[i][0]+' · '+C[c][0])
+ const draw=()=>{if(el.isConnected&&el.ticket===id)paint(el,i,c,source)}
+ const id=el.ticket=(el.ticket||0)+1
+ if(source.complete&&source.naturalWidth)draw()
+ else source.addEventListener('load',draw,{once:true})
+}
+function choose(c){
+ selected=c
+ $('#color').textContent=C[c][0]
+ document.querySelectorAll('.dot').forEach((e,i)=>e.setAttribute('aria-pressed',c===i))
+ $('#sample').style.cssText=$('.dot[aria-pressed=true]').style.cssText
+ $('#real').hidden=true
+ $('#render').hidden=false
+ $('#caption').textContent='Simulation IA · '+C[c][0]+' · Teinte indicative'
+ preview($('#render'),current<0?model:current,c)
+ if(current<0)return
+ let v=variant(current,c);$('#add').disabled=!!V&&!v?.[3];$('#add').textContent=$('#add').disabled?'Indisponible':'Ajouter au panier · '+money(v?v[2]/100:P[current][2])
+}
+function visual(){return '<div class="visual"><canvas id="render" role="img" width="584" height="436"></canvas><img hidden id="real" alt="Photo de la collection"><small id="caption" aria-live="polite"></small></div>'}
+function controls(){return '<div class="cloth"><div id="sample"></div>'+swatches().replace('<div class="sw">','</div><div class="sw">')}
+function palette(){
+ current=-1
+ show('<div class="detail">'+visual()+'<div><h3>Le nuancier</h3><select aria-label="Modèle" onchange="model=Number(this.value);choose(selected)">'+P.map(([n],i)=>'<option value="'+i+'" '+(model===i?'selected':'')+'>'+n+'</option>').join('')+'</select>'+controls()+'<button class="cta wide" onclick="product(model,selected)">Voir la fiche dans cette teinte →</button></div></div>')
+ choose(selected)
+}
+function product(i,c=P[i][5]-1){
+ current=model=i
+ let [t,h,r,d,b,,g]=P[i],pics=g.split(' ')
+ show('<div class="detail">'+visual()+'<div><h3>'+t+'</h3>'+d+controls()+'<small>Livraison incluse en France métropolitaine</small><button class="cta wide" id="add" onclick="add()"></button><p>'+b+'</p><small>Photos réelles de la gamme</small><div class="thumbs"><button class="returnAI" onclick="choose(selected)">Aperçu IA</button>'+pics.map((f,j)=>'<button onclick="photo(this)"><img alt="Vue '+(j+1)+'" src="'+A[f+'.jpg']+'"></button>').join('')+'</div></div></div>')
+ choose(c)
+}
+function photo(b){
+ $('#render').hidden=true
+ $('#real').hidden=false
+ $('#real').src=b.firstChild.src
+ $('#caption').textContent='Photo réelle de la gamme · Coloris indépendant de la sélection'
+}
+function add(){let l=cart.find(x=>x.i===current&&x.c===selected);if(l)l.q++;else cart.push({i:current,c:selected,q:1});save();basket()}
+function change(j,n){cart[j].q+=n;cart=cart.filter(l=>l.q>0);save();basket()}
+function basket(){let total=0;show('<h3>Votre panier</h3>'+(cart.length?cart.map(({i,c,q},j)=>{let r=(variant(i,c)?.[2]/100||P[i][2])*q;total+=r;return '<div class="line"><div><canvas class="cartPic" role="img"></canvas></div><div>'+P[i][0]+'<br><small>'+C[c][0]+'</small><div class="qty"><button aria-label="Réduire" onclick="change('+j+',-1)">−</button><span>'+q+'</span><button aria-label="Augmenter" onclick="change('+j+',1)">+</button></div></div>'+money(r)+'</div>'}).join('')+'<div class="row">Total <strong>'+money(total)+'</strong></div><button class="cta wide" onclick="pay()">Passer au paiement →</button><p role="status" id="status"></p>':'<p>Votre panier est vide.</p>')+'<a href="#collection" onclick="dlg.close();filterBy(0)" class="textlink">Continuer mes achats</a>',true);document.querySelectorAll('.cartPic').forEach((el,j)=>preview(el,cart[j].i,cart[j].c))}
+function pay(){if(!V){$('#status').textContent='Aperçu local · Le paiement Shopify est désactivé. Aucune commande ne sera envoyée.';return}
+if(cart.some(({i,c})=>!variant(i,c)?.[3])){$('#status').textContent='Un coloris est indisponible. Retirez-le pour continuer.';return}
+location.href='/cart/'+cart.map(({i,c,q})=>variant(i,c)[1]+':'+q).join(',')}
+filterBy(0);save();let idx=P.findIndex(p=>'ondea-'+p[1]===D);if(idx>=0)product(idx)
+</script><style>
+#sample{width:53px;height:53px;background-size:2305% auto;border-radius:10px}
+.cloth{display:flex;align-items:center;gap:14px;margin-top:18px}
+.visual{position:sticky;top:0;align-self:start;background:var(--paper);z-index:1;padding-bottom:7px}
+#render,#real,.cartPic{width:100%;aspect-ratio:584/436;height:auto;object-fit:contain;background:#f1f1f1;border-radius:14px}
+#caption{display:block;font-size:12px}
+.returnAI,select{border-radius:8px;padding:8px;border:1px solid #d5ccc1;background:transparent;color:inherit;font:inherit}
+select{width:100%;padding:12px}.returnAI{font-size:12px;height:50px}
+.close{z-index:3;position:sticky;top:0;float:right;margin:-28px -25px 0 0}
+.detail{width:100%;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media(max-width:740px){.detail{grid-template-columns:minmax(0,1fr);gap:5px}.visual{top:-35px;padding-top:12px}#render,#real{max-height:30dvh}.close{margin:-28px -12px 0 0;top:-28px}.cloth{margin-top:10px}#sample{width:38px;height:38px}.sw{margin:12px 3px}.detail h3{margin:6px 0 10px}.detail .wide{margin-top:12px}}
+</style></body></html>

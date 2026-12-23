@@ -74,6 +74,7 @@ test-results/
 !/outputs/Installation.txt
 !/outputs/Apercu/
 /outputs/Apercu/*
+!/outputs/Apercu/index.html
 !/outputs/Apercu/assets/
 /outputs/Apercu/assets/*
 !/outputs/Apercu/assets/*.jpg

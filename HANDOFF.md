@@ -2,6 +2,8 @@
 
 ## Point d’arrêt
 
+Le premier push sur main (4ae4dea) a été vérifié avec 38 fichiers. À la demande du propriétaire, le dépôt suit désormais aussi [outputs/Apercu/index.html](outputs/Apercu/index.html), accessible depuis le README. Les 22 ressources nécessaires sont suivies. La page locale correspond au générateur, sans changement fonctionnel. Pour les prochaines modifications, régénérer et versionner le HTML avec les sources. Sur un autre poste, préserver toute copie locale modifiée du HTML avant le premier pull de cette mise à jour.
+
 Git a été initialisé sur le Mac sur la branche `main` sans historique local antérieur. Le distant `origin` est configuré pour `https://github.com/moyotAAA/bubule.git`. Le premier commit regroupe la documentation, les sources, les tests et les ressources vérifiées. Aucun changement de fonctionnalité, de prix ou de catalogue.
 
 **À la reprise**, vérifier `git status -sb`, `git branch -vv` et, après authentification, `git ls-remote --symref origin HEAD refs/heads/main`. Comparer les identifiants avec `git rev-parse HEAD`. La configuration d’origin seule ne prouve pas qu’un push a réussi. Le connecteur GitHub dans Codex et Git en ligne de commande s’authentifient séparément. Si un historique distant existe, l’examiner avant toute intégration, sans forcer le push. Suivre ensuite le démarrage du README.

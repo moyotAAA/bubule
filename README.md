@@ -4,9 +4,13 @@ Boutique en français destinée au marché français, avec un aperçu local et u
 
 **Nouvelle session Codex** — lire [AGENTS.md](AGENTS.md) puis [HANDOFF.md](HANDOFF.md) avant de modifier des fichiers. Les tarifs proposés en conversation diffèrent du catalogue généré.
 
-## Démarrer depuis un clone
+## [Voir le fichier index.html sur GitHub](outputs/Apercu/index.html)
 
-Prérequis de construction : Python 3.9 ou plus récent avec la bibliothèque standard et un navigateur moderne. Aucun serveur applicatif, outil npm ou compte Shopify nécessaire pour l’aperçu. Exécuter les commandes depuis la racine qui contient ce fichier. Sur un nouveau clone, construire avant d’ouvrir la page.
+Pour afficher le site sur Mac ou Windows, clonez le dépôt ou téléchargez-le avec **Code → Download ZIP** et extrayez l’archive. Ouvrez ensuite **outputs → Apercu → index.html** dans un navigateur. Gardez le dossier `assets` à côté du fichier. Aucune installation nécessaire pour cet aperçu.
+
+## Reconstruire après une modification des sources
+
+Prérequis de construction : Python 3.9 ou plus récent avec la bibliothèque standard et un navigateur moderne. Aucun serveur applicatif, outil npm ou compte Shopify nécessaire pour l’aperçu. Exécuter les commandes depuis la racine qui contient ce fichier.
 
 **macOS, Terminal**
 
@@ -41,7 +45,7 @@ Si le lanceur Windows `py` manque, utiliser `python` après avoir vérifié sa v
 | `outputs/Catalogue.csv` | Import généré en UTF-8 avec BOM, cinq produits en brouillon, 160 variantes |
 | `outputs/Ondea.zip` | Thème généré, 22 ressources, layout Liquid, 11 templates, configuration et locale française |
 
-Les trois sorties générées sont exclues de Git. Les photos et vidéos de présentation destinées aux clients, hors dossier du site, restent locales. Elles ne seront pas récupérées par un clone.
+Le HTML est versionné avec ses ressources. Après une modification des sources, reconstruire et inclure le HTML mis à jour dans le même commit. Le CSV et le ZIP du thème restent exclus de Git. Les photos et vidéos de présentation destinées aux clients, hors dossier du site, restent locales. Elles ne seront pas récupérées par un clone.
 
 ## Fonctionnement
 
@@ -67,4 +71,4 @@ Le second test réécrit la planche locale `work/check.jpg`. Les deux tests util
 
 Une fois un dépôt privé créé et alimenté avec autorisation, cloner sur chaque nouvelle machine avec `git clone URL_DU_DEPOT`, ouvrir sa racine dans Codex, puis suivre le démarrage ci-dessus. Ne jamais copier les dépendances natives du Mac sur Windows.
 
-Sur les clones existants, vérifier `git status --short --branch` avant de travailler, puis `git pull --ff-only` si la branche suivie est propre. En cas de divergence, examiner l’historique avant toute intégration. Reconstruire après synchronisation. En fin de session, documenter les changements, contrôler le diff et, si autorisé, valider puis pousser la branche avant de changer de poste. GitHub ne synchronise ni le panier, ni les fichiers ignorés, ni l’administration Shopify, ni les conversations Codex.
+Sur les clones existants, vérifier `git status --short --branch` avant de travailler, puis `git pull --ff-only` si la branche suivie est propre. En cas de divergence, examiner l’historique avant toute intégration. Reconstruire si les sources ont changé sans mise à jour du HTML. En fin de session, documenter les changements, contrôler le diff et, si autorisé, valider puis pousser la branche avant de changer de poste. GitHub ne synchronise ni le panier, ni les fichiers ignorés, ni l’administration Shopify, ni les conversations Codex.
