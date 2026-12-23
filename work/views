@@ -1,0 +1,41 @@
+let model=1
+const source=new Image()
+source.src=window.ondeaBase
+function preview(el,i,c){
+ el.setAttribute('aria-label',P[i][0]+' · '+C[c][0])
+ const draw=()=>{if(el.isConnected&&el.ticket===id)paint(el,i,c,source)}
+ const id=el.ticket=(el.ticket||0)+1
+ if(source.complete&&source.naturalWidth)draw()
+ else source.addEventListener('load',draw,{once:true})
+}
+function choose(c){
+ selected=c
+ $('#color').textContent=C[c][0]
+ document.querySelectorAll('.dot').forEach((e,i)=>e.setAttribute('aria-pressed',c===i))
+ $('#sample').style.cssText=$('.dot[aria-pressed=true]').style.cssText
+ $('#real').hidden=true
+ $('#render').hidden=false
+ $('#caption').textContent='Simulation IA · '+C[c][0]+' · Teinte indicative'
+ preview($('#render'),current<0?model:current,c)
+ if(current<0)return
+ let v=variant(current,c);$('#add').disabled=!!V&&!v?.[3];$('#add').textContent=$('#add').disabled?'Indisponible':'Ajouter au panier · '+money(v?v[2]/100:P[current][2])
+}
+function visual(){return '<div class="visual"><canvas id="render" role="img" width="584" height="436"></canvas><img hidden id="real" alt="Photo de la collection"><small id="caption" aria-live="polite"></small></div>'}
+function controls(){return '<div class="cloth"><div id="sample"></div>'+swatches().replace('<div class="sw">','</div><div class="sw">')}
+function palette(){
+ current=-1
+ show('<div class="detail">'+visual()+'<div><h3>Le nuancier</h3><select aria-label="Modèle" onchange="model=Number(this.value);choose(selected)">'+P.map(([n],i)=>'<option value="'+i+'" '+(model===i?'selected':'')+'>'+n+'</option>').join('')+'</select>'+controls()+'<button class="cta wide" onclick="product(model,selected)">Voir la fiche dans cette teinte →</button></div></div>')
+ choose(selected)
+}
+function product(i,c=P[i][5]-1){
+ current=model=i
+ let [t,h,r,d,b,,g]=P[i],pics=g.split(' ')
+ show('<div class="detail">'+visual()+'<div><h3>'+t+'</h3>'+d+controls()+'<small>Livraison incluse en France métropolitaine</small><button class="cta wide" id="add" onclick="add()"></button><p>'+b+'</p><small>Photos réelles de la gamme</small><div class="thumbs"><button class="returnAI" onclick="choose(selected)">Aperçu IA</button>'+pics.map((f,j)=>'<button onclick="photo(this)"><img alt="Vue '+(j+1)+'" src="'+A[f+'.jpg']+'"></button>').join('')+'</div></div></div>')
+ choose(c)
+}
+function photo(b){
+ $('#render').hidden=true
+ $('#real').hidden=false
+ $('#real').src=b.firstChild.src
+ $('#caption').textContent='Photo réelle de la gamme · Coloris indépendant de la sélection'
+}
