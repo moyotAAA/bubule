@@ -32,10 +32,15 @@ jobs:
         with:
           enablement: true
 
+      - name: Prepare website
+        run: |
+          mkdir -p public
+          cp -R outputs/Apercu/. public/
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: outputs/Apercu
+          path: public
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Deploy website
